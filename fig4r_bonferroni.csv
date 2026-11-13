@@ -1,0 +1,5 @@
+sheet_row,comparison,mean_diff,ci_95,below_threshold,summary,adjusted_p
+5,PGE2 100 nM vs. PF,103.5,"47,50 to 159,5",Yes,****,"<0,0001"
+6,PGE2 100 nM vs. BCG,35.42,"-20,56 to 91,40",No,ns,0.4183
+7,PGE2 100 nM vs. StHt31,95.44,"39,46 to 151,4",Yes,***,0.0003
+8,PGE2 100 nM vs. CGRP,108.2,"52,19 to 164,1",Yes,****,"<0,0001"

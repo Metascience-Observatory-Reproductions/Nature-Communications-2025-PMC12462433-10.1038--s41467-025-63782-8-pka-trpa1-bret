@@ -1,0 +1,24 @@
+[
+ {
+  "location": "41467_2025_63782_MOESM7_ESM.xlsx sheet Fig 4r, column '0.0', cells Q6:Q101",
+  "inputs": {
+   "file": "41467_2025_63782_MOESM7_ESM.xlsx",
+   "page": null,
+   "generator": "numpy_legacy:uniform",
+   "seed": 0,
+   "stream_position": 1,
+   "n_values": 96,
+   "n_blocks": 1,
+   "match_kind": "ordered",
+   "tier": 1,
+   "excess_bits": 1077.7,
+   "log10_chance": -324.4,
+   "sheet": "Fig 4r",
+   "column": "0.0",
+   "cells": [
+    "Q6:Q101"
+   ],
+   "cells_exact": true
+  }
+ }
+]
