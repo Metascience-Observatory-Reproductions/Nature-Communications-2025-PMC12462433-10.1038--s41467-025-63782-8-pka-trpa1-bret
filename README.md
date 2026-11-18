@@ -44,6 +44,8 @@ using GraphPad Prism 8".
 Column Q of `Fig 4r` is reproduced by this recipe (all **96 of 96** cells):
 
 ```python
+import numpy as np
+
 np.random.seed(0)
 u = np.random.rand(97)                     # draw 0 is not printed
 column_Q = 0.8803968861808029 * (u[1:] - 15/16)     # rows 6-101
