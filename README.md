@@ -106,7 +106,7 @@ difference.
 ## Not explained
 
 - **The other 39 traces.** The screen of every sheet and column of the Source Data file found
-  this column only (`screen/xlsx_screen_run_meta.json`: 15,997 sequences, 1 hit). A second
+  this column only (the screen's run record: 15,997 sequences, 1 hit). A second
   screen of this sheet alone, run with GPU-assisted deep matching, timed out without a result
   and is not used. No other column is therefore claimed or excluded beyond that first screen.
 - **Why draw 0 is not printed,** and why the draws are scaled by 0.8804 and shifted by 15/16 of
